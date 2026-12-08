@@ -95,7 +95,7 @@ Os resultados gerados durante as execuções são organizados na pasta `resultad
 O projeto utiliza Git e GitHub para controle de versão, organização dos arquivos e acompanhamento das alterações realizadas durante o desenvolvimento.
 
 ## Autor
-
+José Guilherme de Lima Ferreira Souza
 Desenvolvido como projeto acadêmico.
 
 ---
